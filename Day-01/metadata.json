@@ -1,0 +1,12 @@
+{
+  "day": 1,
+  "date": "2025-09-01",
+  "topic": "Goals of Corporate Finance, Agency Problem & Corporate Governance",
+  "commit_messages": [
+    "Add Day-01 notes on shareholder wealth maximisation",
+    "Implement value-per-share and agency cost calculators",
+    "Add executive payoff and governance score functions",
+    "Document governance mechanisms and practice questions",
+    "Polish Day-01 metadata and demo output"
+  ]
+}

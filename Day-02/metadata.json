@@ -1,0 +1,12 @@
+{
+  "day": 2,
+  "date": "2025-09-02",
+  "topic": "Financial Statements Overview — Income Statement, Balance Sheet & Cash Flows",
+  "commit_messages": [
+    "Add Day-02 overview of the three financial statements",
+    "Implement condensed income statement builder",
+    "Add balance sheet identity check",
+    "Implement indirect-method cash flow statement",
+    "Add exercises and finalise Day-02 metadata"
+  ]
+}

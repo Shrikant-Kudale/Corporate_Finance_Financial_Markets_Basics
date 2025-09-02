@@ -102,3 +102,6 @@ Requires Python 3.9+ with `numpy` and `pandas` installed where imported (`pip in
 2. Why can a profitable firm run out of cash? Give two reasons using the cash flow statement.
 
 Try solving by hand first, then adapt the functions in `corp_fin.py` to check your answers.
+
+
+> Revision note 1: Revised formula notation and clarified variable names.

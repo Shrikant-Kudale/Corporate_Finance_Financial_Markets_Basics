@@ -123,3 +123,6 @@ Try solving by hand first, then adapt the functions in `corp_fin.py` to check yo
 
 
 > Revision note 4: Tidied wording in the theory section for readability.
+
+
+> Revision note 5: Cross-checked definitions against standard textbook notation.

@@ -1,0 +1,12 @@
+{
+  "day": 3,
+  "date": "2025-09-03",
+  "topic": "Liquidity & Solvency Ratios — Current, Quick, Debt-to-Equity & Interest Coverage",
+  "commit_messages": [
+    "Add Day-03 notes on liquidity and solvency",
+    "Implement current, quick and cash ratio functions",
+    "Implement leverage and interest coverage functions",
+    "Add rule-of-thumb interpreter and firm comparison",
+    "Add practice problems for Day-03"
+  ]
+}

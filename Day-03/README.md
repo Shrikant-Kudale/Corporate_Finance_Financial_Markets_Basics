@@ -111,3 +111,6 @@ Requires Python 3.9+ with `numpy` and `pandas` installed where imported (`pip in
 2. EBIT = 90, interest = 30. What does the coverage ratio tell a lender?
 
 Try solving by hand first, then adapt the functions in `corp_fin.py` to check your answers.
+
+
+> Revision note 1: Revised formula notation and clarified variable names.

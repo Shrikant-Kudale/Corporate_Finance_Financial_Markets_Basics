@@ -106,3 +106,6 @@ Requires Python 3.9+ with `numpy` and `pandas` installed where imported (`pip in
 2. Firm X has ROE 20% via leverage, Firm Y has ROE 20% via margin. Which is riskier and why?
 
 Try solving by hand first, then adapt the functions in `corp_fin.py` to check your answers.
+
+
+> Revision note 1: Revised formula notation and clarified variable names.

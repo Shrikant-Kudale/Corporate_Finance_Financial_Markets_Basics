@@ -1,0 +1,12 @@
+{
+  "day": 4,
+  "date": "2025-09-04",
+  "topic": "Profitability & Efficiency Ratios — ROE, ROA, Asset Turnover & DuPont Decomposition",
+  "commit_messages": [
+    "Add Day-04 notes on profitability and efficiency ratios",
+    "Implement ROE, ROA and turnover calculators",
+    "Add 3-step DuPont decomposition",
+    "Add 5-step DuPont and driver diagnosis",
+    "Add Day-04 practice questions and metadata"
+  ]
+}

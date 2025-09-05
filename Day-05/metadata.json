@@ -1,0 +1,12 @@
+{
+  "day": 5,
+  "date": "2025-09-05",
+  "topic": "Free Cash Flow to Firm (FCFF) & Free Cash Flow to Equity (FCFE)",
+  "commit_messages": [
+    "Add Day-05 notes on free cash flow concepts",
+    "Implement FCFF from EBIT and from net income",
+    "Implement FCFE conversions",
+    "Add multi-year FCF table with pandas",
+    "Add practice problems and finalise Day-05"
+  ]
+}

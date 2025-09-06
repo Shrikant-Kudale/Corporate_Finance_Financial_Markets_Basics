@@ -1,0 +1,12 @@
+{
+  "day": 6,
+  "date": "2025-09-06",
+  "topic": "Loan Amortization Schedules & Equal Monthly Installment (EMI) Math",
+  "commit_messages": [
+    "Add Day-06 notes on annuities and EMI derivation",
+    "Implement closed-form EMI calculator",
+    "Add pandas amortization schedule",
+    "Add prepayment impact function",
+    "Add exercises and finalise Day-06 metadata"
+  ]
+}

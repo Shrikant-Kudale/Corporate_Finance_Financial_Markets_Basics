@@ -1,0 +1,12 @@
+{
+  "day": 7,
+  "date": "2025-09-07",
+  "topic": "Bond Fundamentals — Coupon Rate, Par Value, Discount/Premium Pricing",
+  "commit_messages": [
+    "Add Day-07 notes on bond terminology and pricing",
+    "Implement bond price function with frequency support",
+    "Add zero-coupon pricing and par/premium/discount classifier",
+    "Add price-yield sensitivity table",
+    "Add practice questions and finalise Day-07"
+  ]
+}

@@ -108,3 +108,6 @@ Requires Python 3.9+ with `numpy` and `pandas` installed where imported (`pip in
 2. Is it a premium or discount bond? What happens to its price if yields fall to 6%?
 
 Try solving by hand first, then adapt the functions in `corp_fin.py` to check your answers.
+
+
+> Revision note 1: Revised formula notation and clarified variable names.

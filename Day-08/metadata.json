@@ -1,0 +1,12 @@
+{
+  "day": 8,
+  "date": "2025-09-08",
+  "topic": "Yield to Maturity (YTM), Current Yield & Interest Rate Risk (Duration Basics)",
+  "commit_messages": [
+    "Add Day-08 notes on YTM and duration",
+    "Implement bisection YTM solver",
+    "Add current yield and Macaulay/modified duration",
+    "Add convexity adjustment and price change estimator",
+    "Add exercises and finalise Day-08 metadata"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "day": 9,
+  "date": "2025-09-09",
+  "topic": "Equity Valuation — Dividend Discount Model (DDM) & Gordon Growth Model",
+  "commit_messages": [
+    "Add Day-09 notes on DDM and Gordon growth",
+    "Implement Gordon Growth Model with validation",
+    "Add finite and two-stage dividend discount models",
+    "Add sustainable growth and implied return helpers",
+    "Add practice problems and finalise Day-09"
+  ]
+}

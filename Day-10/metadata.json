@@ -1,0 +1,12 @@
+{
+  "day": 10,
+  "date": "2025-09-10",
+  "topic": "Relative Valuation Multiples — P/E, EV/EBITDA, P/B & PEG Ratios",
+  "commit_messages": [
+    "Add Day-10 notes on relative valuation",
+    "Implement P/E, P/B, EV/EBITDA and PEG calculators",
+    "Add peer median helper with statistics module",
+    "Add implied value functions from multiples",
+    "Add exercises and finalise Day-10 metadata"
+  ]
+}

@@ -124,3 +124,6 @@ Try solving by hand first, then adapt the functions in `corp_fin.py` to check yo
 
 
 > Revision note 6: Added a short note on common student mistakes for this topic.
+
+
+> Revision note 7: Revised formula notation and clarified variable names.

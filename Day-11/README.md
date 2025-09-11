@@ -108,3 +108,6 @@ Requires Python 3.9+ with `numpy` and `pandas` installed where imported (`pip in
 2. A fund grew from 100 to 180 in 6 years. Compute the CAGR.
 
 Try solving by hand first, then adapt the functions in `corp_fin.py` to check your answers.
+
+
+> Revision note 1: Revised formula notation and clarified variable names.

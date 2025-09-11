@@ -1,0 +1,12 @@
+{
+  "day": 11,
+  "date": "2025-09-11",
+  "topic": "Historical Return, Arithmetic vs. Geometric Mean (CAGR) & Volatility",
+  "commit_messages": [
+    "Add Day-11 notes on returns and volatility",
+    "Implement holding-period and price-to-return helpers",
+    "Add arithmetic mean, geometric mean and CAGR",
+    "Add annualised volatility using statistics",
+    "Add exercises and finalise Day-11 metadata"
+  ]
+}

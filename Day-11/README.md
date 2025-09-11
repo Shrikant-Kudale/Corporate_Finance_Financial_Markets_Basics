@@ -114,3 +114,6 @@ Try solving by hand first, then adapt the functions in `corp_fin.py` to check yo
 
 
 > Revision note 2: Added a reminder to double-check units (percent vs decimal).
+
+
+> Revision note 3: Expanded the practice-exercise hints for self-study.

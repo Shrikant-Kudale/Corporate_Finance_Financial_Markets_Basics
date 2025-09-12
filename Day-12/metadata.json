@@ -1,0 +1,12 @@
+{
+  "day": 12,
+  "date": "2025-09-12",
+  "topic": "Portfolio Diversification, Covariance & Two-Asset Portfolio Variance",
+  "commit_messages": [
+    "Add Day-12 notes on diversification",
+    "Implement covariance and correlation with numpy",
+    "Add two-asset portfolio return and variance",
+    "Add minimum-variance weights and correlation table",
+    "Add practice problems and finalise Day-12"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "day": 13,
+  "date": "2025-09-13",
+  "topic": "Systematic vs. Unsystematic Risk, Beta ($\\beta$) & Security Market Line (CAPM)",
+  "commit_messages": [
+    "Add Day-13 notes on systematic risk and CAPM",
+    "Implement beta estimation with numpy covariance",
+    "Add CAPM required return and alpha",
+    "Add risk decomposition and beta classifier",
+    "Add exercises and finalise Day-13 metadata"
+  ]
+}

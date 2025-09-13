@@ -122,3 +122,6 @@ Try solving by hand first, then adapt the functions in `corp_fin.py` to check yo
 
 
 > Revision note 5: Cross-checked definitions against standard textbook notation.
+
+
+> Revision note 6: Added a short note on common student mistakes for this topic.

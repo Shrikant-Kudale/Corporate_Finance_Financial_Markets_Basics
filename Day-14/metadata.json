@@ -1,0 +1,12 @@
+{
+  "day": 14,
+  "date": "2025-09-14",
+  "topic": "Risk-Adjusted Performance — Sharpe Ratio, Treynor Ratio & Jensen's Alpha",
+  "commit_messages": [
+    "Add Day-14 notes on risk-adjusted performance",
+    "Implement Sharpe and Treynor ratios",
+    "Add Jensen's alpha calculator",
+    "Add fund comparison table with pandas",
+    "Add practice problems and finalise Day-14"
+  ]
+}

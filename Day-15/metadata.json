@@ -1,0 +1,12 @@
+{
+  "day": 15,
+  "date": "2025-09-15",
+  "topic": "Cost of Debt, Cost of Preferred Stock & Cost of Equity Estimation",
+  "commit_messages": [
+    "Add Day-15 notes on component costs of capital",
+    "Implement approximate YTM and after-tax cost of debt",
+    "Add cost of preferred stock with flotation",
+    "Add CAPM, DDM and bond-yield-plus equity estimates",
+    "Add exercises and finalise Day-15 metadata"
+  ]
+}

@@ -107,3 +107,6 @@ Requires Python 3.9+ with `numpy` and `pandas` installed where imported (`pip in
 2. Preferred pays 6 per share, sells for 75, flotation 3%. Find kp.
 
 Try solving by hand first, then adapt the functions in `corp_fin.py` to check your answers.
+
+
+> Revision note 1: Revised formula notation and clarified variable names.

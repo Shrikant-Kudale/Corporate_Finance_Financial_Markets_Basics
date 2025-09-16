@@ -1,0 +1,12 @@
+{
+  "day": 16,
+  "date": "2025-09-16",
+  "topic": "Weighted Average Cost of Capital (WACC) & Hurdle Rate Computation",
+  "commit_messages": [
+    "Add Day-16 notes on WACC and hurdle rates",
+    "Implement capital weights and WACC function",
+    "Add hurdle rate and accept/reject rule",
+    "Add WACC contribution breakdown table",
+    "Add practice problems and finalise Day-16"
+  ]
+}

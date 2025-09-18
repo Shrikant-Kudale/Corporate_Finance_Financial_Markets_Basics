@@ -112,3 +112,6 @@ Requires Python 3.9+ with `numpy` and `pandas` installed where imported (`pip in
 2. Budget 100; projects cost 60/NPV 25, 50/NPV 22, 40/NPV 15. Which bundle is best?
 
 Try solving by hand first, then adapt the functions in `corp_fin.py` to check your answers.
+
+
+> Revision note 1: Revised formula notation and clarified variable names.

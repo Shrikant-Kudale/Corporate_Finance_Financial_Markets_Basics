@@ -1,0 +1,12 @@
+{
+  "day": 18,
+  "date": "2025-09-18",
+  "topic": "Capital Rationing, Mutually Exclusive Projects & Equivalent Annual Annuity (EAA)",
+  "commit_messages": [
+    "Add Day-18 notes on EAA and capital rationing",
+    "Implement NPV and bisection IRR",
+    "Add equivalent annual annuity and profitability index",
+    "Add brute-force capital rationing selector",
+    "Add practice problems and finalise Day-18"
+  ]
+}

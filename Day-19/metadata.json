@@ -1,0 +1,12 @@
+{
+  "day": 19,
+  "date": "2025-09-19",
+  "topic": "Operating Leverage (DOL), Financial Leverage (DFL) & Combined Leverage (DCL)",
+  "commit_messages": [
+    "Add Day-19 notes on operating and financial leverage",
+    "Implement contribution, EBIT and break-even functions",
+    "Add DOL and DFL calculators",
+    "Add combined leverage sensitivity table",
+    "Add exercises and finalise Day-19 metadata"
+  ]
+}

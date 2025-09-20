@@ -104,3 +104,6 @@ Requires Python 3.9+ with `numpy` and `pandas` installed where imported (`pip in
 2. k0 = 10%, kd = 5%, D/E = 0.5, no tax. Find ke.
 
 Try solving by hand first, then adapt the functions in `corp_fin.py` to check your answers.
+
+
+> Revision note 1: Revised formula notation and clarified variable names.

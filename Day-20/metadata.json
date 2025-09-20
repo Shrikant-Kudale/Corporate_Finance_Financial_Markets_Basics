@@ -1,0 +1,12 @@
+{
+  "day": 20,
+  "date": "2025-09-20",
+  "topic": "Capital Structure Theory — Modigliani-Miller Propositions & Tax Shields",
+  "commit_messages": [
+    "Add Day-20 notes on Modigliani-Miller theory",
+    "Implement MM Proposition I with and without taxes",
+    "Add MM Proposition II cost of equity",
+    "Add tax shield and leverage/WACC table",
+    "Add practice problems and finalise Day-20"
+  ]
+}

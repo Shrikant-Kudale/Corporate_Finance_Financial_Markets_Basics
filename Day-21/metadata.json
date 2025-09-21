@@ -1,0 +1,12 @@
+{
+  "day": 21,
+  "date": "2025-09-21",
+  "topic": "Dividend Policy — Payout Ratios, Stock Splits, Buybacks & Clientele Effect",
+  "commit_messages": [
+    "Add Day-21 notes on dividend policy",
+    "Implement payout, retention and DPS functions",
+    "Add stock split and buyback EPS calculators",
+    "Add clientele effect tax comparison",
+    "Add exercises and finalise Day-21 metadata"
+  ]
+}

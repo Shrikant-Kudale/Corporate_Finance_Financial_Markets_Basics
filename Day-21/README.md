@@ -112,3 +112,6 @@ Requires Python 3.9+ with `numpy` and `pandas` installed where imported (`pip in
 2. A 3-for-1 split occurs at a price of 150 with 10m shares. Find the new price and shares.
 
 Try solving by hand first, then adapt the functions in `corp_fin.py` to check your answers.
+
+
+> Revision note 1: Revised formula notation and clarified variable names.

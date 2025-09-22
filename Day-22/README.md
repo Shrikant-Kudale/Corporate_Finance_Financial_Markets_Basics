@@ -115,3 +115,6 @@ Try solving by hand first, then adapt the functions in `corp_fin.py` to check yo
 
 
 > Revision note 1: Revised formula notation and clarified variable names.
+
+
+> Revision note 2: Added a reminder to double-check units (percent vs decimal).

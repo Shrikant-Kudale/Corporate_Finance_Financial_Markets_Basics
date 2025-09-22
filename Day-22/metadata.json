@@ -1,0 +1,12 @@
+{
+  "day": 22,
+  "date": "2025-09-22",
+  "topic": "Working Capital Management & Cash Conversion Cycle ($CCC = DIO + DSO - DPO$)",
+  "commit_messages": [
+    "Add Day-22 notes on working capital and the CCC",
+    "Implement DIO, DSO and DPO calculators",
+    "Add cash conversion cycle and NWC investment",
+    "Add firm comparison and financing cost",
+    "Add practice problems and finalise Day-22"
+  ]
+}

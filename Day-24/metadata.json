@@ -1,0 +1,12 @@
+{
+  "day": 24,
+  "date": "2025-09-24",
+  "topic": "Accounts Receivable Credit Policy & Cash Budgeting Basics",
+  "commit_messages": [
+    "Add Day-24 notes on credit policy and cash budgets",
+    "Implement cost of forgoing cash discounts",
+    "Add credit policy incremental benefit analysis",
+    "Add monthly cash budget with minimum cash balance",
+    "Add practice problems and finalise Day-24"
+  ]
+}

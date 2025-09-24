@@ -108,3 +108,6 @@ Requires Python 3.9+ with `numpy` and `pandas` installed where imported (`pip in
 2. Why must the carrying cost of receivables be based on variable cost, not sales?
 
 Try solving by hand first, then adapt the functions in `corp_fin.py` to check your answers.
+
+
+> Revision note 1: Revised formula notation and clarified variable names.

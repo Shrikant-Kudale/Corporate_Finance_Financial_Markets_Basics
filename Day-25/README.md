@@ -126,3 +126,6 @@ Try solving by hand first, then adapt the functions in `corp_fin.py` to check yo
 
 
 > Revision note 3: Expanded the practice-exercise hints for self-study.
+
+
+> Revision note 4: Tidied wording in the theory section for readability.

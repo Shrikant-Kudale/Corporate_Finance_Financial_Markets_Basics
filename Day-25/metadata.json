@@ -1,0 +1,12 @@
+{
+  "day": 25,
+  "date": "2025-09-25",
+  "topic": "Money Markets vs. Capital Markets, Primary IPOs & Secondary Exchanges",
+  "commit_messages": [
+    "Add Day-25 notes on money vs capital markets",
+    "Implement T-bill pricing and bond-equivalent yield",
+    "Add IPO proceeds and underpricing analysis",
+    "Add bid-ask spread and simple order matching engine",
+    "Add exercises and finalise Day-25 metadata"
+  ]
+}

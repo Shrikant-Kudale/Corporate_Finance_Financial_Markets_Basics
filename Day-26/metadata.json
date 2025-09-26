@@ -1,0 +1,12 @@
+{
+  "day": 26,
+  "date": "2025-09-26",
+  "topic": "Efficient Market Hypothesis (Weak, Semi-Strong & Strong Forms)",
+  "commit_messages": [
+    "Add Day-26 notes on market efficiency forms",
+    "Implement lag-1 autocorrelation weak-form test",
+    "Add market model estimation with numpy polyfit",
+    "Add abnormal and cumulative abnormal returns event study",
+    "Add practice problems and finalise Day-26"
+  ]
+}

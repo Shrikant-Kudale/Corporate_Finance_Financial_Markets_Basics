@@ -1,0 +1,12 @@
+{
+  "day": 27,
+  "date": "2025-09-27",
+  "topic": "Basics of Derivatives — Forwards, Futures & Option Payoff Diagrams",
+  "commit_messages": [
+    "Add Day-27 notes on forwards, futures and options",
+    "Implement forward pricing and futures P&L",
+    "Add vectorised call and put payoff functions",
+    "Add option strategy profit table and parity check",
+    "Add exercises and finalise Day-27 metadata"
+  ]
+}

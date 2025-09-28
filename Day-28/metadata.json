@@ -1,0 +1,12 @@
+{
+  "day": 28,
+  "date": "2025-09-28",
+  "topic": "Mergers & Acquisitions (M&A) — Synergy Valuation & Accretion/Dilution Basics",
+  "commit_messages": [
+    "Add Day-28 notes on M&A synergies and accretion",
+    "Implement synergy valuation and acquisition premium",
+    "Add acquirer NPV and exchange ratio functions",
+    "Add pro-forma EPS and break-even synergies",
+    "Add practice problems and finalise Day-28"
+  ]
+}

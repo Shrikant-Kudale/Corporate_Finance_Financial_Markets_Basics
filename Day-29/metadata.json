@@ -1,0 +1,12 @@
+{
+  "day": 29,
+  "date": "2025-09-29",
+  "topic": "Corporate Risk Management — Foreign Exchange & Interest Rate Hedging",
+  "commit_messages": [
+    "Add Day-29 notes on FX and interest rate hedging",
+    "Implement covered interest parity forward rate",
+    "Add forward and money-market hedge comparison",
+    "Add swap and FRA cash flow calculators",
+    "Add exercises and finalise Day-29 metadata"
+  ]
+}

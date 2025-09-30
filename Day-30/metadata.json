@@ -1,0 +1,12 @@
+{
+  "day": 30,
+  "date": "2025-09-30",
+  "topic": "Capstone — Company Financial Health Scorer, DCF & WACC Valuation Engine",
+  "commit_messages": [
+    "Add Day-30 capstone overview and workflow",
+    "Implement CAPM, WACC and ratio-based health scorer",
+    "Add Altman Z-score with risk zones",
+    "Add multi-year DCF engine with terminal value",
+    "Add sensitivity demo and finalise repository metadata"
+  ]
+}

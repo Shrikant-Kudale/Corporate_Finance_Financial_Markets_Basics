@@ -9,12 +9,9 @@ A 30-day, junior/undergraduate-level course in **corporate finance and financial
 ```
 Corporate-Finance-Financial-Markets-Basics/
 ├── README.md
-├── repo_metadata.json
-├── backdate_commit_pipeline.py
 ├── Day-01/ ... Day-30/
 │   ├── README.md        # theory, formulas, library examples, code walkthrough
 │   ├── corp_fin.py      # 35-80 line calculator / analyzer
-│   └── metadata.json    # day, date, topic, commit messages
 ```
 
 ## 30-Day Curriculum

@@ -51,30 +51,3 @@ Corporate-Finance-Financial-Markets-Basics/
 | [Day-28](Day-28/) | 2025-09-28 | Mergers & Acquisitions (M&A) — Synergy Valuation & Accretion/Dilution Basics |
 | [Day-29](Day-29/) | 2025-09-29 | Corporate Risk Management — Foreign Exchange & Interest Rate Hedging |
 | [Day-30](Day-30/) | 2025-09-30 | Capstone — Company Financial Health Scorer, DCF & WACC Valuation Engine |
-
-## Requirements
-
-- Python 3.9+
-- `numpy`, `pandas` (`pip install numpy pandas`); `math` and `statistics` are in the standard library
-
-## Running a Day
-
-```bash
-cd Day-01
-python corp_fin.py
-```
-
-## Backdated Commit Pipeline
-
-`backdate_commit_pipeline.py` builds a Git history for Sept 1-30, 2025 (daytime timestamps, +05:30).
-
-1. Create an **empty** repository on GitHub and copy its URL.
-2. From the repository root run `python backdate_commit_pipeline.py`.
-3. Enter the URL, then the minimum (default 2) and maximum (default 5) commits per day.
-4. Review the summary table and answer `y` at the prompt to run `git push -u origin main`.
-
-The script removes a stale `.git/index.lock`, initialises Git on `main` if needed, checks `user.name`/`user.email`, stages files gradually across each day's commits, and appends small revision notes to that day's `README.md` when it needs extra commits. Every git command has a 15-second timeout (the final push allows longer).
-
-## Disclaimer
-
-Educational material only, not investment advice. Numbers in the demos are illustrative.
